@@ -1,4 +1,3 @@
-# Coposition
 [![Build Status](https://travis-ci.org/earlymarket/CoPosition.svg?branch=master)](https://travis-ci.org/earlymarket/CoPosition)
 
 ## Setup
